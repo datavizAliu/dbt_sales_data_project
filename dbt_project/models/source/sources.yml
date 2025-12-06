@@ -1,0 +1,11 @@
+sources:
+  - name: source #name of schema in database
+    database: dbt_test_dev # name of database/catalog 
+    schema: source # name of schema where source data resides  
+    tables:
+      - name: fact_sales
+      - name: fact_returns
+      - name: dim_date
+      - name: dim_store
+      - name: dim_product
+      - name: dim_customer

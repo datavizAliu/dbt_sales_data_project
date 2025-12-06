@@ -1,0 +1,11 @@
+dbt_project:
+  outputs:
+    dev:
+      catalog: dbt_test_dev
+      host: dbc-aa7b0645-c116.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/a56e50804e6cdb54
+      schema: default
+      threads: 1
+      token: dapi7d132b33a34eb986e29a347749c9aecd
+      type: databricks
+  target: dev
