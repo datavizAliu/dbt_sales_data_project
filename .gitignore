@@ -1,0 +1,23 @@
+# dbt profiles (contains secrets)
+dbt_project/profiles.yml
+
+# dbt artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

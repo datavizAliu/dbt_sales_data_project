@@ -1,0 +1,34 @@
+# dbt profiles template
+# Copy this file to `profiles.yml` and fill in your credentials.
+# IMPORTANT: Never commit `profiles.yml` to version control—set environment variables instead.
+
+dbt_project:
+  outputs:
+    dev:
+      catalog: dbt_test_dev
+      host: dbc-aa7b0645-c116.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/a56e50804e6cdb54
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+    prod:
+      catalog: dbt_test_prod
+      host: dbc-aa7b0645-c116.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/a56e50804e6cdb54
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN_PROD') }}"
+      type: databricks
+  target: dev
+
+# Setup instructions:
+# 1. Generate a new Databricks personal access token at: https://databricks.com/docs/dev-tools/auth#personal-access-tokens
+# 2. Set environment variables:
+#    - Windows (PowerShell):
+#      $env:DATABRICKS_TOKEN = "your_token_here"
+#      $env:DATABRICKS_TOKEN_PROD = "your_prod_token_here"
+#    - macOS/Linux (bash):
+#      export DATABRICKS_TOKEN="your_token_here"
+#      export DATABRICKS_TOKEN_PROD="your_prod_token_here"
+# 3. Run dbt commands (dbt will read tokens from env vars)
