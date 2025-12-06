@@ -6,6 +6,6 @@ dbt_project:
       http_path: /sql/1.0/warehouses/a56e50804e6cdb54
       schema: default
       threads: 1
-      token: dapi7d132b33a34eb986e29a347749c9aecd
+      token: dapi091b8127522e9fd1d2c6d2c6372b7fb5
       type: databricks
   target: dev
